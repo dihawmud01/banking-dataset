@@ -47,3 +47,4 @@ Output variable (desired target): <br>
 17 - y - has the client subscribed a term deposit? (binary: "yes","no") <br>
 
 Missing Attribute Values: None
+k
